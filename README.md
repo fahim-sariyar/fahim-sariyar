@@ -93,7 +93,7 @@ I'm **Fahim Sariyar Shovon**, a **CSE undergraduate at BUBT** from **Dhaka, Bang
 </picture>
 <br/><br/>
  
-> *"First, solve the problem. Then, write the code."* — John Johnson
+> *"First, solve the problem. Then, write the code."* — Fahim Sariyar Shovon
  
 <br/>
 <!-- 💌 CONNECT -->
