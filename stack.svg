@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<style>.t{animation:up .8s ease both}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}</style>
+<text x="20" y="34" fill="#22d3ee" font-size="14" font-family="Consolas,monospace" letter-spacing="2">// TECH STACK</text>
+<g class="t" style="animation-delay:0s"><rect x="20" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="57" y="74" width="52" height="52" rx="14" fill="#e34f26"/><text x="83" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">H5</text>
+<text x="83" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">HTML5</text>
+<text x="83" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Markup</text></g>
+<g class="t" style="animation-delay:.12s"><rect x="158" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="195" y="74" width="52" height="52" rx="14" fill="#1572b6"/><text x="221" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">C3</text>
+<text x="221" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">CSS3</text>
+<text x="221" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Layout + motion</text></g>
+<g class="t" style="animation-delay:.24s"><rect x="296" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="333" y="74" width="52" height="52" rx="14" fill="#f7df1e"/><text x="359" y="107" text-anchor="middle" fill="#111" font-size="18" font-weight="700">JS</text>
+<text x="359" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">JavaScript</text>
+<text x="359" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Interactivity</text></g>
+<g class="t" style="animation-delay:.36s"><rect x="434" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="471" y="74" width="52" height="52" rx="14" fill="#3178c6"/><text x="497" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">TS</text>
+<text x="497" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">TypeScript</text>
+<text x="497" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Typed builds</text></g>
+<g class="t" style="animation-delay:.48s"><rect x="572" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="609" y="74" width="52" height="52" rx="14" fill="#88ce02"/><text x="635" y="107" text-anchor="middle" fill="#111" font-size="18" font-weight="700">GS</text>
+<text x="635" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">GSAP</text>
+<text x="635" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Scroll animation</text></g>
+<g class="t" style="animation-delay:.60s"><rect x="710" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="747" y="74" width="52" height="52" rx="14" fill="#ffffff"/><text x="773" y="107" text-anchor="middle" fill="#111" font-size="18" font-weight="700">3D</text>
+<text x="773" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">Three.js</text>
+<text x="773" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">WebGL scenes</text></g>
+<g class="t" style="animation-delay:.72s"><rect x="848" y="54" width="126" height="150" rx="16" fill="#171a2a" stroke="#262a40"/>
+<rect x="885" y="74" width="52" height="52" rx="14" fill="#f05032"/><text x="911" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">Git</text>
+<text x="911" y="156" text-anchor="middle" fill="#e8e9f3" font-size="15" font-weight="600">Git</text>
+<text x="911" y="180" text-anchor="middle" fill="#9a9db5" font-size="12">Version control</text></g>
+</svg>
