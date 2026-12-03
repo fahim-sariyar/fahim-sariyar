@@ -15,7 +15,8 @@
 ## 👋 About me
  
 I'm **Fahim Sariyar Shovon**, a **CSE undergraduate at BUBT** from **Dhaka, Bangladesh**. I write clean, efficient C/C++, dive deep into data structures and algorithms, and build fast, cinematic, anime-inspired web experiences with React and GSAP.
- 
+
+ My portfolio: https://fahim-sariyar.netlify.app/
 - 🎓 **Studying:** Computer Science & Engineering at BUBT
 - 🧠 **Deep diving into:** Data Structures & Algorithms
 - 🏆 **Competitive programming:** Codeforces Pupil · HackerRank C++ 4★ · 300+ problems solved
