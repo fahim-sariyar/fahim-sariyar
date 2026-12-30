@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Fahim Sariyar Shovon, Software Developer and AI/ML Enthusiast">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12294a"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="16" fill="url(#b)"/>
+<g stroke="#38bdf8" stroke-opacity=".28" stroke-width="1.5">
+<path d="M860 80L970 60M860 80L970 150M860 80L970 240M860 220L970 60M860 220L970 150M860 220L970 240M970 60L1080 105M970 60L1080 195M970 150L1080 105M970 150L1080 195M970 240L1080 105M970 240L1080 195"/>
+</g>
+<g fill="#38bdf8"><circle cx="860" cy="80" r="9"/><circle cx="860" cy="220" r="9"/><circle cx="970" cy="60" r="9"/><circle cx="970" cy="150" r="9"/><circle cx="970" cy="240" r="9"/></g>
+<g fill="#34d399"><circle cx="1080" cy="105" r="9"/><circle cx="1080" cy="195" r="9"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="64" y="128" font-size="54" font-weight="700" fill="#f8fafc">Fahim Sariyar Shovon</text>
+<rect x="66" y="152" width="96" height="5" rx="2.5" fill="url(#a)"/>
+<text x="64" y="202" font-size="26" fill="#cbd5e1">Software Developer · AI/ML Enthusiast</text>
+<text x="64" y="240" font-size="19" fill="#94a3b8">B.Sc. in CSE, BUBT · Dhaka, Bangladesh</text>
+</g>
+</svg>
