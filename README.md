@@ -38,13 +38,13 @@
 
 <div align="center">
 
-<img src="./assets/about-card.svg" width="100%" alt="7th semester CSE student at BUBT, looking for a software or AI/ML internship">
+<img src="./assets/about-card.svg" width="100%" alt="Final-year CSE student at BUBT, looking for a software or AI/ML internship">
 
 </div>
 
 <br>
 
-> I'm **Fahim Sariyar Shovon**, a Computer Science and Engineering student at **Bangladesh University of Business and Technology (BUBT)** in **Dhaka, Bangladesh**. I build Android and desktop apps with **Java**, train machine learning models in **Python**, and work on **ESP32** and IoT projects. I'm looking for a software or AI/ML internship where I can apply these skills and keep learning.
+> I'm **Fahim Sariyar Shovon**, a final-year (8th semester) Computer Science and Engineering student at **Bangladesh University of Business and Technology (BUBT)** in **Dhaka, Bangladesh**. I work as **ASR and Admin at GVN Consortium**. I build Android and desktop apps with **Java**, train machine learning models in **Python**, and work on **ESP32** and IoT projects. I'm looking for a software or AI/ML internship where I can apply these skills and keep learning.
 
 <br>
 
@@ -265,6 +265,8 @@
 <a href="mailto:fahim.k4.it@gmail.com"><img src="./assets/btn-email.svg" width="188" alt="Email"></a>
 &nbsp;
 <a href="https://www.facebook.com/fahim.sariyar.shovon.2024"><img src="./assets/btn-facebook.svg" width="188" alt="Facebook"></a>
+&nbsp;
+<a href="https://wa.me/8801518989658"><img src="./assets/btn-whatsapp.svg" width="188" alt="WhatsApp"></a>
 
 </div>
 
@@ -281,6 +283,8 @@
 <div align="center">
 
 Open to internships, junior software or AI/ML roles, and project collaboration.
+
+**WhatsApp:** [01518989658](https://wa.me/8801518989658)
 
 <br>
 
