@@ -82,6 +82,8 @@
 
 <div align="center">
 
+<a href="https://gvnconsortium.netlify.app"><img src="./assets/proj-gvn.svg" width="98%" alt="GVN Consortium Website, live"></a>
+
 <a href="https://github.com/fahim-sariyar/Machine-learning"><img src="./assets/proj-marathon.svg" width="48.5%" alt="Ultra-Marathon Speed Prediction"></a>
 <a href="https://github.com/fahim-sariyar/Emotional-diary-android-app"><img src="./assets/proj-diary.svg" width="48.5%" alt="Emotional Diary"></a>
 
@@ -102,6 +104,7 @@
 
 | Repository | What's inside |
 |:--|:--|
+| [GVN Consortium website](https://github.com/fahim-sariyar/gvn-frontend-v1) | Source code in HTML, CSS and JavaScript |
 | [Java problems](https://github.com/fahim-sariyar/Java_Problems) | OOP, collections, trees, backtracking and bit manipulation |
 | [Data structures](https://github.com/fahim-sariyar/Data-Structure) | Graphs, hash tables, linked lists and searching |
 | [LeetCode solutions](https://github.com/fahim-sariyar/LeetCode-Problem-Solve) | Solved mainly in C++ |
