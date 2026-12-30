@@ -1,115 +1,60 @@
-<div align="center">
-<!-- 🎬 HERO -->
-<img src="./hero.svg" alt="Hi there, I'm Fahim Sariyar — Frontend Developer and C++ problem solver" width="100%"/>
-<br/>
-<a href="https://codeforces.com/profile/fahim2004"><img src="https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=0d0e16" alt="Codeforces Pupil"/></a>
-<a href="https://www.hackerrank.com/fahim"><img src="https://img.shields.io/badge/HackerRank-C%2B%2B%204%E2%98%85-2EC866?style=flat-square&logo=hackerrank&logoColor=white&labelColor=0d0e16" alt="HackerRank C++ 4 stars"/></a>
-<img src="https://img.shields.io/badge/DSA-300%2B%20solved-f472b6?style=flat-square&labelColor=0d0e16" alt="300+ DSA problems"/>
-<a href="https://github.com/fahim-sariyar?tab=followers"><img src="https://img.shields.io/github/followers/fahim-sariyar?label=Followers&style=flat-square&color=a78bfa&labelColor=0d0e16" alt="Followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=fahim-sariyar&color=22d3ee&style=flat-square&label=Profile+views" alt="Profile views"/>
- 
-</div>
-<br/>
-<!-- 👋 ABOUT + 🪪 ID CARD -->
-<img src="./Fahim-lanyard.svg" alt="Fahim Sariyar Shovon — Developer ID" width="300" align="right"/>
-## 👋 About me
- 
-I'm **Fahim Sariyar Shovon**, a **CSE undergraduate at BUBT** from **Dhaka, Bangladesh**. I write clean, efficient C/C++, dive deep into data structures and algorithms, and build fast, cinematic, anime-inspired web experiences with React and GSAP.
+<p align="center">
+  <img src="./assets/header.svg" alt="Fahim Sariyar Shovon, Software Developer and AI/ML Enthusiast" width="100%">
+</p>
 
- My portfolio: https://fahim-it.netlify.app
-- 🎓 **Studying:** Computer Science & Engineering at BUBT
-- 🧠 **Deep diving into:** Data Structures & Algorithms
-- 🏆 **Competitive programming:** Codeforces Pupil · HackerRank C++ 4★ · 300+ problems solved
-- 🎬 **On the web:** motion design, scroll storytelling and GSAP animation
-- 💬 **Ask me about:** C, C++, OOP, DSA, Python, Java
-- 🤝 **Open to:** collaborations, internships and freelance work
-- 📫 **Reach me:** [fahim.k4.it@gmail.com](mailto:fahim.k4.it@gmail.com)
-<br clear="right"/>
-## 🛠️ Tech stack
- 
 <p align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark" alt="C, C++, Python, Java, JavaScript, TypeScript"/>
-  <br/><br/>
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,threejs&theme=dark" alt="HTML, CSS, React, Tailwind, Three.js"/>
-  <br/><br/>
-  <b>Databases &amp; tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,linux,vscode&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, Linux, VS Code"/>
+  <a href="https://fahim-it.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/fahim-sariyar-shovon-b8b4342b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/fahim173"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://codeforces.com/profile/fahim2004"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="mailto:fahim.k4.it@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+## About me
+
+I'm a Computer Science and Engineering student at **Bangladesh University of Business and Technology (BUBT)**. I build Android and desktop apps, train machine learning models in Python, and work on ESP32 and IoT projects.
+
+- **Looking for:** a software or AI/ML internship
+- **Working on:** Emotional Diary, an Android diary app with Gemini AI
+- **Latest research:** predicting ultra-marathon running speed from 1M+ race results
+- **Based in:** Dhaka, Bangladesh
+
+## Featured projects
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**Ultra-Marathon Speed Prediction**](https://github.com/fahim-sariyar/Machine-learning)<br><sub>[Kaggle notebook](https://www.kaggle.com/code/fahim173/ultra-marathon-running)</sub> | Classifies runners into three speed groups and measures how far each prediction can be trusted | Python, Scikit-learn, Pandas |
+| [**Emotional Diary**](https://github.com/fahim-sariyar/Emotional-diary-android-app)<br><sub>Team project</sub> | Android diary with mood tracking, reminders and Gemini AI | Java, XML, Firebase |
+| [**Fire and Gas Detection Robot**](https://github.com/fahim-sariyar/CSE-325-326-Microprocessor-and-Microcontroller)<br><sub>Team project</sub> | Obstacle-avoiding robot that detects fire and gas and reports over Wi-Fi | ESP32, C/C++, sensors |
+| [**Smart Agriculture System**](https://github.com/fahim-sariyar/Smart-Agriculture-Management-System-Iot-and-ML) | Manages farmers, land, crops and irrigation, and collects field sensor data through an API | Python, Flask, MySQL |
+| **Medicine Reminder**<br><sub>Private repository</sub> | Desktop app that helps patients keep track of their medication schedule | Java, JavaFX, SQLite |
+| [**Bank Management System**](https://github.com/fahim-sariyar/Bank-Management-System) | Console app for opening accounts, deposits, withdrawals and account details | C++ |
+
+## Tech stack
+
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css" height="40" alt="Java, Python, C, C++, HTML, CSS"> |
+| **Apps and backend** | <img src="https://skillicons.dev/icons?i=androidstudio,firebase,flask,mysql,sqlite" height="40" alt="Android Studio, Firebase, Flask, MySQL, SQLite"> |
+| **Machine learning** | <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn"> Pandas, NumPy, Jupyter |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm" height="40" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm"> |
+
+## Problem solving and coursework
+
+- [**Java problems**](https://github.com/fahim-sariyar/Java_Problems): OOP, collections, trees, backtracking and bit manipulation
+- [**Data structures**](https://github.com/fahim-sariyar/Data-Structure): graphs, hash tables, linked lists and searching
+- [**LeetCode solutions**](https://github.com/fahim-sariyar/LeetCode-Problem-Solve): solved mainly in C++
+- [**Computer networks**](https://github.com/fahim-sariyar/Computer-Network): Cisco Packet Tracer labs on routing, OSPF, NAT and DHCP
+- [**Compiler design**](https://github.com/fahim-sariyar/Compiler-Design-in-University-): lexer and parser labs in C
+
+## GitHub activity
+
 <p align="center">
-  <img src="https://img.shields.io/badge/OOP-a78bfa?style=for-the-badge&labelColor=0d0e16" alt="OOP"/>
-  <img src="https://img.shields.io/badge/DSA-f472b6?style=for-the-badge&labelColor=0d0e16" alt="DSA"/>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=0d0e16" alt="GSAP"/>
-  <img src="https://img.shields.io/badge/Problem_Solving-22d3ee?style=for-the-badge&labelColor=0d0e16" alt="Problem solving"/>
-  <img src="https://img.shields.io/badge/Clean_Code-34d399?style=for-the-badge&labelColor=0d0e16" alt="Clean code"/>
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D chart of my GitHub contributions over the last year" width="100%">
 </p>
-## 🏆 Competitive programming
- 
-| Platform | Achievement | Profile |
-|:---|:---|:---|
-| <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="16"/> **Codeforces** | Pupil | [fahim2004](https://codeforces.com/profile/fahim2004) |
-| <img src="https://cdn.simpleicons.org/hackerrank/2EC866" width="16"/> **HackerRank** | C++ 4★ | [fahim](https://www.hackerrank.com/fahim) |
-| 🧩 **Overall** | 300+ DSA problems solved | — |
- 
-## 💻 Software projects
- 
-| Project | What it is | Stack | Link |
-|:---|:---|:---|:---:|
-| **Bank Management System** <br/><sub>SDP 100</sub> | Console-based banking system — accounts, deposits, withdrawals, fund transfers and persistent transaction logs | `C++` `OOP` `File I/O` | [Repo ↗](https://github.com/fahim-sariyar/Bank-Management-System) |
-| **Imotion Diary** <br/><sub>SDP 200</sub> | Emotion and mood-tracking diary with analytics — log daily feelings and see emotional trends in an interactive CLI | `C++` `STL` `Analytics` | Coming soon |
-| **Medicine Reminder** <br/><sub>Advanced Programming · Featured</sub> | Medication scheduler with alarm notifications, dosage tracking and prescription management, using JSON storage | `C++17` `Multithreading` `JSON` `CLI` | Private |
- 
-## 🎌 Web builds
- 
-| Project | What it is | Stack | Stars |
-|:---|:---|:---|:---:|
-| [**Emotional Diary**](https://github.com/fahim-sariyar/Emotional_Dairy) | Awwwards-style scroll experience with a thunder-crack transformation | `HTML` `CSS` `JS` `GSAP` | ⭐ 25 |
-| [**Zoro — King of Hell**](https://github.com/fahim-sariyar?tab=repositories) | Cinematic character landing page | `HTML` `CSS` `JS` | ⭐ 9 |
-| [**Demon Slayer — Yoriichi & Kokushibo**](https://github.com/fahim-sariyar?tab=repositories) | Split-screen duel storytelling | `HTML` `CSS` `JS` | ⭐ 8 |
-| [**JJK — Sukuna**](https://github.com/fahim-sariyar?tab=repositories) | Motion-heavy fan experience | `HTML` `CSS` `JS` | ⭐ 8 |
-| [**One Piece 3D Website**](https://github.com/fahim-sariyar?tab=repositories) | 3D web experience | `TypeScript` `Three.js` | ⭐ 2 |
-| [**Impact**](https://github.com/fahim-sariyar?tab=repositories) | Responsive landing build | `HTML` `CSS` | ⭐ 2 |
- 
-## 📊 GitHub at a glance
- 
-<p align="center">
-  <img src="./Fahim-stats.svg" alt="GitHub stats" height="200"/>
-  <img src="./Fahim-langs.svg" alt="Top languages" height="200"/>
-</p>
-<p align="center">
-  <img src="./Fahim-trophies.svg" alt="GitHub trophies" width="100%"/>
-</p>
-<div align="center">
-## 🌃 Contribution city
- 
-*Every commit builds another tower — rebuilt automatically every day.*
- 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" width="100%"/>
-<br/><br/>
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahim-sariyar/fahim-sariyar/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/fahim-sariyar/fahim-sariyar/output/github-snake-pink.svg" alt="Contribution snake" width="100%"/>
-</picture>
-<br/><br/>
- 
-> *"First, solve the problem. Then, write the code."* — Fahim Sariyar Shovon
- 
-<br/>
-<!-- 💌 CONNECT -->
-<img src="./connect.svg" alt="Let's build something together" width="100%"/>
-<a href="https://www.facebook.com/fahim.sariyar.shovon.2024"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-<a href="https://www.linkedin.com/in/fahim-sariyar-shovon-b8b4342b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://x.com/FahimSariyar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://www.instagram.com/fahim.sariyar"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:fahim.k4.it@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://codeforces.com/profile/fahim2004"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-<a href="https://www.hackerrank.com/fahim"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
- 
-<br/><br/>
- 
-**Keep coding, keep growing.** 💜
- 
-</div>
- 
+
+<p align="center"><sub>Updated automatically every day</sub></p>
+
+## Get in touch
+
+I'm open to internships, junior roles and project collaboration. The best way to reach me is **[fahim.k4.it@gmail.com](mailto:fahim.k4.it@gmail.com)**.
